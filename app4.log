@@ -1,0 +1,39 @@
+20:47:05.386 [Thread-0] DEBUG org.springframework.boot.devtools.restart.classloader.RestartClassLoader - Created RestartClassLoader org.springframework.boot.devtools.restart.classloader.RestartClassLoader@1703e330
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::               (v2.7.18)
+
+2026-08-22 20:47:05.920  INFO 3600 --- [  restartedMain] com.example.demo.DemoApplication         : Starting DemoApplication using Java 1.8.0_502 on NTT-GLM7YJ4 with PID 3600 (C:\Arshin\Others\tmp\target\classes started by 10335197 in C:\Arshin\Others\tmp)
+2026-08-22 20:47:05.922  INFO 3600 --- [  restartedMain] com.example.demo.DemoApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-08-22 20:47:05.982  INFO 3600 --- [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-08-22 20:47:05.982  INFO 3600 --- [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-08-22 20:47:06.784  INFO 3600 --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-08-22 20:47:06.864  INFO 3600 --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 70 ms. Found 3 JPA repository interfaces.
+2026-08-22 20:47:07.827  INFO 3600 --- [  restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2026-08-22 20:47:07.836  INFO 3600 --- [  restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-08-22 20:47:07.837  INFO 3600 --- [  restartedMain] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.83]
+2026-08-22 20:47:07.930  INFO 3600 --- [  restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-08-22 20:47:07.930  INFO 3600 --- [  restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1948 ms
+2026-08-22 20:47:07.966  INFO 3600 --- [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-08-22 20:47:08.099  INFO 3600 --- [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-08-22 20:47:08.110  INFO 3600 --- [  restartedMain] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:demodb'
+2026-08-22 20:47:08.246  INFO 3600 --- [  restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-08-22 20:47:08.367  INFO 3600 --- [  restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 5.6.15.Final
+2026-08-22 20:47:08.492  INFO 3600 --- [  restartedMain] o.hibernate.annotations.common.Version   : HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2026-08-22 20:47:08.599  INFO 3600 --- [  restartedMain] org.hibernate.dialect.Dialect            : HHH000400: Using dialect: org.hibernate.dialect.H2Dialect
+2026-08-22 20:47:09.314  INFO 3600 --- [  restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-08-22 20:47:09.329  INFO 3600 --- [  restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-08-22 20:47:09.957  INFO 3600 --- [  restartedMain] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@7619f73c, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@3d23e1e4, org.springframework.security.web.context.SecurityContextPersistenceFilter@4b4dd488, org.springframework.security.web.header.HeaderWriterFilter@1bce115e, org.springframework.security.web.csrf.CsrfFilter@1a500daa, org.springframework.security.web.authentication.logout.LogoutFilter@594c919b, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@383e79f2, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@7a5ca618, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@6ce83bfd, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@19e09992, org.springframework.security.web.session.SessionManagementFilter@42c2cd37, org.springframework.security.web.access.ExceptionTranslationFilter@2bcd12e0, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@539a2cca]
+2026-08-22 20:47:10.149  INFO 3600 --- [  restartedMain] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page template: index
+2026-08-22 20:47:10.519  INFO 3600 --- [  restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-08-22 20:47:10.602  INFO 3600 --- [  restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+2026-08-22 20:47:10.622  INFO 3600 --- [  restartedMain] com.example.demo.DemoApplication         : Started DemoApplication in 5.223 seconds (JVM running for 5.894)
+2026-08-22 20:47:12.066  INFO 3600 --- [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-08-22 20:47:12.066  INFO 3600 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-08-22 20:47:12.067  INFO 3600 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-08-22 20:47:45.179  WARN 3600 --- [nio-8080-exec-4] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'POST' not supported]
